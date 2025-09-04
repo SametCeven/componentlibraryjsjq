@@ -1,0 +1,32 @@
+{
+  "name": "componentlibraryjsjq",
+  "version": "1.0.0",
+  "description": "Component library with vanilla JS + jQuery.",
+  "main": "dist/componentlibraryjsjq.js",
+  "module": "dist/componentlibraryjsjq.esm.js",
+  "style": "dist/componentlibraryjsjq.css",
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "vite",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "ui-library",
+    "jquery",
+    "carousel",
+    "range-input",
+    "story"
+  ],
+  "author": "Samet Ceven",
+  "license": "MIT",
+  "dependencies": {
+    "jquery": "^3.7.1"
+  },
+  "devDependencies": {
+    "@rollup/plugin-terser": "^0.4.4",
+    "rollup": "^4.0.0",
+    "rollup-plugin-css-only": "^4.0.0",
+    "vite": "^5.0.0"
+  }
+}
